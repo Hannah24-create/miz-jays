@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react'
 import axios from 'axios'
 import { getApiUrl } from '../config/api'
 import './Portfolio.css'
+import PageTransition from '../components/PageTransition'
 
 function Portfolio() {
     const [videos, setVideos] = useState([])
@@ -22,6 +23,7 @@ function Portfolio() {
     }, [])
 
     return (
+        <PageTransition>
         <div className='portfolio'>
 
             <div className='portfolio-header' data-aos='fade-up'>
@@ -63,7 +65,8 @@ function Portfolio() {
                 </div>
             )}
 
-        </div>
+            </div>
+        </PageTransition>
     )
 }
 

@@ -3,6 +3,7 @@ import { useParams, Link } from 'react-router-dom'
 import axios from 'axios'
 import { getApiUrl, getAssetUrl } from '../config/api'
 import './ServiceDetail.css'
+import PageTransition from '../components/PageTransition'
 
 function ServiceDetail() {
     const { id } = useParams()
@@ -42,6 +43,7 @@ function ServiceDetail() {
     }
 
     return (
+        <PageTransition>
         <div className='service-detail'>
 
             <div className='service-detail-container'>
@@ -92,7 +94,8 @@ function ServiceDetail() {
 
             </div>
 
-        </div>
+            </div>
+        </PageTransition>
     )
 }
 

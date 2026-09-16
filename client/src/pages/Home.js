@@ -7,6 +7,7 @@ import { MdOutlineContentCut } from 'react-icons/md'
 import { BsCalendarCheck, BsEmojiSmile } from 'react-icons/bs'
 import { BiHome } from 'react-icons/bi'
 import './Home.css'
+import PageTransition from '../components/PageTransition'
 
 
 function Home() {
@@ -26,6 +27,7 @@ function Home() {
     }, [])
 
     return (
+        <PageTransition>
         <div className='home'>
 
             
@@ -202,6 +204,7 @@ function Home() {
             </div>
 
         </div>
+        </PageTransition>
     )
 }
 

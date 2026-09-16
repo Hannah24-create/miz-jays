@@ -3,6 +3,7 @@ import axios from 'axios'
 import './shop.css'
 import {BsTruck , BsPatchCheck , BsHeadset} from 'react-icons/bs'
 import { getApiUrl, getAssetUrl } from '../config/api'
+import PageTransition from '../components/PageTransition'
 
 function Shop() {
     const [products, setProducts] = useState([])
@@ -50,7 +51,8 @@ function Shop() {
     }
 
     return (
-        <div className='shop'>
+        <PageTransition>
+            <div className='shop'>
 
             <div className='shop-header' data-aos='fade-up'>
                 <div className='section-divider'></div>
@@ -189,7 +191,8 @@ function Shop() {
                 
             )}
 
-        </div>
+            </div>
+        </PageTransition>
     )
 }
 

@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import axios from 'axios'
 import { getApiUrl, getAssetUrl } from '../config/api'
 import './Services.css'
+import PageTransition from '../components/PageTransition'
 
 
 function Services() {
@@ -32,6 +33,7 @@ function Services() {
     }
 
     return (
+        <PageTransition>    
         <div className='services'>
             <div className='services-header'>
                 <div className='section-divider'></div>
@@ -65,9 +67,12 @@ function Services() {
                     </div>
                     )
                 })}
-            </div>
-        </div>
-    )
-}
+                </div>
+                </div>
+            </PageTransition>
+
+                    )
+                    }
+                
 
 export default Services

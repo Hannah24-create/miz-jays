@@ -1,9 +1,11 @@
 import React from 'react'
 import './About.css'
+import PageTransition from '../components/PageTransition'
 
 function About() {
     return (
-        <div className='about'>
+        <PageTransition>
+            <div className='about'>
 
             <div className='about-container'>
 
@@ -79,7 +81,8 @@ function About() {
 
             </div>
 
-        </div>
+            </div>
+        </PageTransition>
     )
 }
 
