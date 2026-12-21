@@ -1,7 +1,7 @@
 # Miz Jays Beauty Salon Website
 
 A full-stack beauty salon website built with the MERN stack
-(MongoDB, Express, React, Node.js)
+MongoDB, Express, React, Node.js....
 
 ## About
 
