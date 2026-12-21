@@ -1,0 +1,21 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# The deployable site is the Create React App frontend in client/.
+# The Express API in server/ is not built or deployed by this config.
+[build]
+  base = "client"
+  # Install client dependencies explicitly so react-scripts is always present,
+  # even when the build runs without Netlify's automatic install step.
+  command = "npm ci && npm run build"
+  publish = "build"
+
+[build.environment]
+  # react-router-dom 7 requires Node 20+
+  NODE_VERSION = "22"
+
+# The app uses BrowserRouter, so deep links like /about or /admin/dashboard
+# must fall back to index.html instead of returning 404.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
